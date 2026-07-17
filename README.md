@@ -1,3 +1,7 @@
+<img width="695" height="451" alt="Screenshot 2026-07-17 112352" src="https://github.com/user-attachments/assets/041147ce-27cb-416d-b6bf-ec6e409b4cdb" />
+<img width="691" height="437" alt="Screenshot 2026-07-17 112320" src="https://github.com/user-attachments/assets/b7ac8a09-c73e-431e-8feb-63b1bfce97c1" />
+<img width="683" height="478" alt="Screenshot 2026-07-17 112219" src="https://github.com/user-attachments/assets/b2270af2-bda3-4b42-a653-768d40c21be0" />
+<img width="685" height="440" alt="Screenshot 2026-07-17 112143" src="https://github.com/user-attachments/assets/71b1166c-2d00-43c9-94b9-de7f3e764e1b" />
 # PLP Python Week 3 Assignment
 
 This repository contains solutions for the Week 3 Python assignment.
